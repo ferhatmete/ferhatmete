@@ -2,9 +2,7 @@
 
 Frontend Developer in Istanbul with 4.5+ years of experience in **React, TypeScript and React Native**. I've built logistics dashboards, device monitoring panels and corporate websites, and I ship my own mobile apps end to end.
 
-🟢 Open to new frontend and React Native roles.
-
-**Portfolio:** [ferhatmete.vercel.app](https://ferhatmete.vercel.app) · **LinkedIn:** [linkedin.com/in/fmete34](https://www.linkedin.com/in/fmete34/) · **Email:** ferhatmete9224@gmail.com
+**Portfolio:** [ferhatmete.vercel.app](https://ferhatmete.vercel.app)
 
 #### Apps I've shipped
 
