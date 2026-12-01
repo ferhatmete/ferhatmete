@@ -1,45 +1,35 @@
-<div align=center>
-<h1> Welcome 👋 </h1>
-</div>
-  
+### Hi, I'm Ferhat 👋
 
-<h2> 🤵 About Me: </h2>
+Frontend Developer in Istanbul with 4.5+ years of experience in **React, TypeScript and React Native**. I've built logistics dashboards, device monitoring panels and corporate websites, and I ship my own mobile apps end to end.
 
-- 🔭 I’m currently exploring on ReactJS, React Native and NodeJS.
-- 👯 I’m looking to collaborate on Frontend projects.
-- 🎯 I’m currently focusing on: React, NextJS and NodeJS.
-- 🌟 Main languages: Javascript
-- 🎵 Love metal, rock, deep house and synthwave musics.
+🟢 Open to new frontend and React Native roles.
 
-## 💻 GitHub Profile Stats
-<div>
-<!-- <img width="49.5%" height="220px" alt="ferhatmete's Github Stats" src="https://github-readme-stats.vercel.app/api?username=ferhatmete&show_icons=true&count_private=true&theme=nord"/> -->
-<img width="49.5%" height="220px" src="https://github-readme-streak-stats.herokuapp.com/?user=ferhatmete&theme=nord" alt="ferhatmete" />
-<!-- <img width="49.5%" height="220px" src="https://github-readme-stats.vercel.app/api/top-langs?username=ferhatmete&langs_count=10&show_icons=true&locale=en&layout=compact&theme=nord" alt="ferhatmete" /> -->
-<div/>
+**Portfolio:** [ferhatmete.vercel.app](https://ferhatmete.vercel.app) · **LinkedIn:** [linkedin.com/in/fmete34](https://www.linkedin.com/in/fmete34/) · **Email:** ferhatmete9224@gmail.com
 
-----
+#### Apps I've shipped
 
-### Tech Stack
+| App | What it does | Stack |
+| --- | --- | --- |
+| [CalorieSignal](https://play.google.com/store/apps/details?id=com.caloriesignal.app) | AI calorie and macro tracking from meal photos, meal planning, premium subscription | React Native, Expo, TypeScript, Node.js, Express, PostgreSQL, Prisma |
+| [Asteria](https://play.google.com/store/apps/details?id=com.ferhatmete.asteria) | Daily horoscopes, birth charts and tarot; 100+ downloads | React Native, Expo, TypeScript, Node.js |
 
-![Javascript](	https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Typescript](https://img.shields.io/badge/Typescript-5C2D91?style=for-the-badge&logo=Typescript&logoColor=white)
+#### Experience
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next](https://img.shields.io/badge/Nextjs-20232A?style=for-the-badge&logo=nextjslogoColor=61DAFB)
+- **iyziShip** — Frontend Developer (2023–2026): web interfaces for an e-commerce shipping platform; built the company's React Native mobile app from scratch.
+- **Sercair** — Frontend Developer (2023): R&D dashboards for remotely monitoring air purification devices.
+- **iGO Aİmalathane** — Junior Frontend Developer (2022–2023): page designs for emaayakkabi.com, 2nd place at the 21st Golden Spider Awards.
 
-![Redux](https://img.shields.io/badge/Redux-20232A?style=for-the-badge&logo=reduxlogoColor=61DAFB)
+#### Tech
 
-![Html](https://img.shields.io/badge/Html-20232A?style=for-the-badge&logo=html&logoColor=61DAFB)
-![CSS](https://img.shields.io/badge/Css-20232A?style=for-the-badge&logo=css&logoColor=61DAFB)
-![SCSS](https://img.shields.io/badge/Scss-20232A?style=for-the-badge&logo=scss&logoColor=61DAFB)
-
-![Bootstrap](https://img.shields.io/badge/Bootstrap-20232A?style=for-the-badge&logo=bootstrap&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-20232A?style=for-the-badge&logo=tailwind&logoColor=61DAFB)
-
-### Desing
-
-![Figma](https://img.shields.io/badge/Figma-20232A?style=for-the-badge&logo=figma&logoColor=61DAFB)
-
-### Contact Me
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ferhatmete/)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Sass](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
