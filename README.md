@@ -13,12 +13,6 @@ Frontend Developer in Istanbul with 4.5+ years of experience in **React, TypeScr
 | [CalorieSignal](https://play.google.com/store/apps/details?id=com.caloriesignal.app) | AI calorie and macro tracking from meal photos, meal planning, premium subscription | React Native, Expo, TypeScript, Node.js, Express, PostgreSQL, Prisma |
 | [Asteria](https://play.google.com/store/apps/details?id=com.ferhatmete.asteria) | Daily horoscopes, birth charts and tarot; 100+ downloads | React Native, Expo, TypeScript, Node.js |
 
-#### Experience
-
-- **iyziShip** — Frontend Developer (2023–2026): web interfaces for an e-commerce shipping platform; built the company's React Native mobile app from scratch.
-- **Sercair** — Frontend Developer (2023): R&D dashboards for remotely monitoring air purification devices.
-- **iGO Aİmalathane** — Junior Frontend Developer (2022–2023): page designs for emaayakkabi.com, 2nd place at the 21st Golden Spider Awards.
-
 #### Tech
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
